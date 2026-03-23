@@ -1,0 +1,127 @@
+Design
+
+So I am planning on making a HashMap with Reference to each node (of the doubly linked list) and reservation id.
+Then a doubly linked list implementation, inorder to support dynamic data storage, both ways data reading,
+and wasy updation and deletion. The doubly linked list would store a Reservation object. The hashmap would store
+reservation Id as the key, and the reference to the DLL node as the value.
+There are two more hashmaps, one having bus Id as the key and Bus object as the value, and another having
+Customer Id as the key and customer object as the value.
+The customer object has an implcit doubly linked list stored with their reservations.
+The bus object is updated with each seat reservation
+Customer is added to queue if they want to change seat, and the bus is full, if the bus is not full, they get
+their seat changed. If a seat number is entered and it is already booked, allow ywo options, whether to wait
+in Queue for that seat or pick a different seat
+After cancellation, a message will be printed saying that seat is available.
+Messages are printed when a seat is booked, a bust is registered, customer registers.
+All the reservations are displayed by taversing teh DLL.
+I can define a custom map for srilankan districts
+Store registered seats lists for a bus object.
+
+
+Main Menu
+
+===== BUS RESERVATION SYSTEM =====
+1. Register Customer
+2. Register Bus
+3. Search (Buses or Customer or Reservation)
+4. Reserve a Seat
+5. Cancel a Reservation
+6. Request Seat Change
+7. Display All (Reservations or Customers or Busses)
+8. Sort Reservation (by Age or Name)
+9. Check seat queue update
+10. Exit
+Select an option: _
+
+Bus Data
+--- BUS REGISTRATION ---
+Enter Total Seats:
+Enter Starting District:
+Enter Ending District:
+Enter Starting Time (HH:MM):
+Enter Fare:
+Bus registered successfully with Bus Id Bxx.
+
+
+Customer Data
+--- CUSTOMER REGISTRATION ---
+Enter Customer Name:
+Enter Mobile Number:
+Enter Email ID:
+Enter City:
+Enter Age:
+Customer registered successfully.
+
+
+Reservation
+--- RESERVE A SEAT ---
+Enter Customer ID:
+Enter Bus ID:
+Enter Desired Seat Number:
+Reservation successful. Reservation ID: R123
+
+search bus
+--- SEARCH BUSES ---
+Enter Starting Point:
+Enter Ending Point:
+Available Buses:
+- Bus ID: 101, Time: 07:30, Fare: 250.0
+- Bus ID: 102, Time: 09:00, Fare: 200.0\
+
+
+Cancel Reservation
+--- CANCEL RESERVATION ---
+Enter Reservation ID:
+Reservation cancelled successfully.
+Seat is now available.
+Notifying next customer in change request queue (if any)...
+
+
+Seat change request
+--- REQUEST SEAT CHANGE ---
+Enter Customer ID:
+Enter Current Reservation ID:
+Enter Desired Seat Number :
+
+Seat available. Seat changed successfully.
+OR
+No seats available. Added to seat change queue.
+
+
+display reservations
+--- ALL RESERVATIONS ---
+Reservation ID | Customer Name | Bus ID | Seat No | Time
+----------------------------------------------------------
+R123           | John Doe      | 101    | 12      | 2025-08-01 07:00
+...
+
+
+sort reservations by age, and name of customers
+--- SORT CUSTOMERS BY AGE ---
+Choose sorting algorithm:
+1. Merge Sort
+2. Insertion Sort
+Sorted List:
+Name | Age
+-------------
+John | 21
+Anne | 22
+
+
+Shortest path
+--- SHORTEST PATH ANALYSIS ---
+Sample Graph:
+A -5-> B -2-> C -3-> D
+Apply algorithm:
+1. Dijkstra
+2. Bellman-Ford
+
+Shortest path from A to D using Dijkstra: A → B → C → D (Cost: 10)
+
+
+
+
+
+
+
+
